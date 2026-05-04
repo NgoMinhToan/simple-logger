@@ -1,6 +1,6 @@
 {
   "name": "@mtoan/simple-logger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create simple log tree system, can extend and modify output, can intergrate with storage",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
