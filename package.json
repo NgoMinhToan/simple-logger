@@ -1,5 +1,5 @@
 {
-  "name": "simple-logger",
+  "name": "@mtoan/simple-logger",
   "version": "0.1.0",
   "description": "Create simple log tree system, can extend and modify output, can intergrate with storage",
   "main": "./lib/module/index.js",
@@ -51,7 +51,7 @@
     "type": "git",
     "url": "git+https://github.com/NgoMinhToan/simple-logger.git"
   },
-  "author": "toan.ngo <toan.ngo@southtelecom.vn> (https://github.com/NgoMinhToan/simple-logger)",
+  "author": "toan.ngo <toan.ngo@southtelecom.vn> (https://github.com/NgoMinhToan)",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/NgoMinhToan/simple-logger/issues"
